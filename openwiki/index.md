@@ -5,6 +5,7 @@ okf_version: "0.1"
 # Files
 
 - [CalDiy Client SDK - Quickstart](quickstart.md)
+- [Developer Guide](developer-guide.md)
 
 # Directories
 

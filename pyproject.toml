@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta:__legacy__"
+
+[project]
+name = "caldiy-client"
+version = "0.1.0"
+description = "caldiy client is a Python library that provides an interface to interact with the caldiy API, enabling users to manage bookings, event types, and slots programmatically."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.14.1",
+    "aiohttp-retry>=2.9.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["caldiy*", "caldiy_client*"]

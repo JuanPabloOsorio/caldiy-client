@@ -7,6 +7,11 @@ A Python async client library for interacting with the Cal.diy scheduling API. T
 ```bash
 pip install caldiy-client
 ```
+
+# Using uv (recommended)
+uv add caldiy-client
+```
+
 # OpenWiki Documentation
 
 This is the OpenWiki documentation for the CalDiy Client SDK. [openWiki Docs](openwiki/quickstart.md)
